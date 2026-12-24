@@ -1,4 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://sablevoyd.com/</loc><lastmod>2026-12-04</lastmod><priority>1.0</priority></url>
+  <url><loc>https://sablevoyd.com/</loc><lastmod>2026-12-24</lastmod><priority>1.0</priority></url>
+  <url><loc>https://sablevoyd.com/services/reels-shorts-editing/</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
+  <url><loc>https://sablevoyd.com/services/youtube-video-editing/</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
+  <url><loc>https://sablevoyd.com/services/motion-graphics/</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
+  <url><loc>https://sablevoyd.com/services/hooks-scripting-shoot-planning/</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
 </urlset>
